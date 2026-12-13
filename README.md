@@ -44,7 +44,7 @@ A base apresenta variáveis calculadas por fórmulas que incluem fatores aleató
 
 O notebook pode ser executado diretamente no Google Colab, sem necessidade de baixar manualmente o dataset.
 
-[Acessar o notebook no Google Colab](https://colab.research.google.com/drive/1rVGRvYDyfB6oGSnkwkZPy0J6yzL8_BtK?usp=sharing)
+[Acessar o notebook no Google Colab](https://colab.research.google.com/drive/1pmPbkvVB-PQ0egiL42aW_13i2Fu15GBr?usp=sharing).
 
 ## Instituição
 
